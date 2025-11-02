@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data
+data/input_animations/**/*.png
+data/input_animations/**/*.jpg
+data/reference_images/**/*.png
+data/reference_images/**/*.jpg
+!data/**/.gitkeep
+data/checkpoints/
+data/test_animation/**/*.png
+!data/test_animation/.gitkeep
+
+# Results
+results/**/*.png
+results/**/*.jpg
+results/**/*.mp4
+results/**/*.json
+!results/.gitkeep
+
+# Models
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Temporary
+*.tmp
+*.temp
+.temp/
+__temp__/

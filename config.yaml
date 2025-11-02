@@ -1,0 +1,53 @@
+# Configuration File
+
+# Paths
+paths:
+  data_dir: "data"
+  input_animations: "data/input_animations"
+  reference_images: "data/reference_images"
+  checkpoints: "data/checkpoints"
+  output_dir: "results"
+
+# Model Settings
+model:
+  model_id: "runwayml/stable-diffusion-v1-5"
+  controlnet_id: "lllyasviel/sd-controlnet-canny"
+  device: "cuda"
+  dtype: "float16"
+
+# Processing Parameters
+preprocessing:
+  target_size: [512, 512]
+  canny_low: 50
+  canny_high: 150
+
+delaunay:
+  grid_spacing: 32
+  min_points: 4
+
+optical_flow:
+  pyr_scale: 0.5
+  levels: 3
+  winsize: 15
+  iterations: 3
+
+diffusion:
+  num_steps: 30
+  guidance_scale: 7.5
+  controlnet_scale: 1.0
+  prompt: "anime character colored with vivid colors, high quality"
+  negative_prompt: "blurry, low quality, distorted, ugly"
+
+temporal:
+  max_correspondence_distance: 20.0
+  temporal_blend: 0.3
+  smoothing_kernel_size: 3
+
+optimization:
+  enable_attention_slicing: true
+  enable_xformers: true
+  batch_size: 1
+
+testing:
+  test_frame_count: 5
+  verbose: true
