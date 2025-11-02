@@ -223,3 +223,4 @@ This project is licensed under the MIT License.
 
 *Built with ❤️ using PyTorch and Streamlit*# Temporal_Sketch-Colorization
 # Temporal_Sketch-Colorization2
+# Temporal_Sketch-Colorization2
